@@ -68,3 +68,6 @@ Run it yourself:
 python3 etsy_position_tracker.py examples/check-2026-12-21.json
 python3 etsy_position_tracker.py --self-test
 ```
+
+## Run it with an AI assistant
+You do not need to read code. Paste this page's link into Muse or any AI assistant and say "Run this for my shop" with your shop name and your main keywords. The assistant does the rest with you. New to Muse? Our invite code is **EDVDHI** (in the app: Settings, Redeem referral code, in your first 48 hours; on muse.ai: Settings, General, Usage).

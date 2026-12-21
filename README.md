@@ -48,3 +48,10 @@ in the companion repo, [tinyfish-workflows](https://github.com/RustyDrops/tinyfi
 - Drafts and reports only, unless the fix says otherwise. A person approves before anything posts or sends.
 - No secrets, keys, or private data in any file. If a fix needs an account, it needs yours, set up by you.
 - Every fix ships with a worked example, so you can see what the output actually looks like before you run it.
+
+## Run any fix here with an AI assistant
+You do not need to read code. Open Muse or any AI assistant, paste the link to a fix in this repo, and say "Run this for my business" plus the details it asks for. The assistant reads the fix and walks you through it, step by step.
+
+New to Muse? Use our invite code **EDVDHI** when you join. In the Muse app: Settings, then Redeem referral code (available in the first 48 hours after joining). On muse.ai: Settings, General, Usage, then Redeem invite code.
+
+Some fixes use TinyFish for web work. You can try it with our referral link: https://rustydrops.github.io/tinyfish-workflows/try/
