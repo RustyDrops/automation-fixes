@@ -1,0 +1,919 @@
+{
+  "date": "2026-12-21",
+  "product_type": "handmade beaded jewelry",
+  "keywords": [
+    "beaded jewelry",
+    "beaded bracelet",
+    "gift for mom",
+    "bridesmaid jewelry",
+    "handmade jewelry gift"
+  ],
+  "posts_scanned": 229,
+  "scan_errors": [],
+  "buyer_signals": [
+    {
+      "username": "donnie__paul",
+      "url": "https://www.threads.com/@donnie__paul/post/DhODB53juTF",
+      "score": 7,
+      "likes": 0,
+      "replies": 2,
+      "keyword": "gift for mom",
+      "buyer_phrases": [
+        "i need some ideas",
+        "need some ideas",
+        "shopping for"
+      ],
+      "text": "Ok guys as I begin to prepare for Christmas shopping for my S/O I need some ideas of what to get her. We have a couple more days so take your time and only comment really good things that will be easy to find and won\u2019t have to fight any holiday crowds I\u2019m gonna go Wednesday while she is at work so \u2026",
+      "query": "looking for gift for mom"
+    },
+    {
+      "username": "talaroque",
+      "url": "https://www.threads.com/@talaroque/post/DgpcrIcEXhK",
+      "score": 5,
+      "likes": 23,
+      "replies": 84,
+      "keyword": "gift for mom",
+      "buyer_phrases": [
+        "recommendations for a",
+        "christmas gift",
+        "ideas for"
+      ],
+      "text": "LF recommendations for affordable Christmas gift ideas for moms \ud83e\udd17 (Budget: P100 and below)",
+      "query": "looking for gift for mom"
+    },
+    {
+      "username": "thegallerychennai",
+      "url": "https://www.threads.com/@thegallerychennai/post/DhMUNPIgK9M",
+      "score": 5,
+      "likes": 1,
+      "replies": 11,
+      "keyword": "beaded jewelry",
+      "buyer_phrases": [
+        "i am looking for",
+        "looking for",
+        "gift for my"
+      ],
+      "text": "I am looking for special customized gift for my customer. He wants give this to her spouse. Eternal Rose inside a Glass Dome Star Map Miniature Palace Model Personalised Crystal with Name Engraving Rose Gift Box with a Hidden Surprise Customised Portrait Indian-Style Souvenir Musical Keepsake Box I\u2026",
+      "query": "who makes beaded jewelry"
+    }
+  ],
+  "buyer_spots": [
+    {
+      "username": "talaroque",
+      "posts": 1,
+      "buyer": 1,
+      "seller": 0,
+      "other": 0,
+      "likes": 23,
+      "replies": 84,
+      "sample_url": "https://www.threads.com/@talaroque/post/DgpcrIcEXhK",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "buyer",
+      "spot_score": 194,
+      "followers": 76
+    },
+    {
+      "username": "thegallerychennai",
+      "posts": 1,
+      "buyer": 1,
+      "seller": 0,
+      "other": 0,
+      "likes": 1,
+      "replies": 11,
+      "sample_url": "https://www.threads.com/@thegallerychennai/post/DhMUNPIgK9M",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "buyer",
+      "spot_score": 26,
+      "followers": 5
+    },
+    {
+      "username": "donnie__paul",
+      "posts": 1,
+      "buyer": 1,
+      "seller": 0,
+      "other": 0,
+      "likes": 0,
+      "replies": 2,
+      "sample_url": "https://www.threads.com/@donnie__paul/post/DhODB53juTF",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "buyer",
+      "spot_score": 7,
+      "followers": 45
+    }
+  ],
+  "seller_spots": [
+    {
+      "username": "graceplaceart",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 18,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@graceplaceart/post/DJXGjWjP0Zs",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 23,
+      "followers": 4101
+    },
+    {
+      "username": "burjuli.co",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 6,
+      "sample_url": "https://www.threads.com/@burjuli.co/post/Dg27id0CN16",
+      "keywords": [
+        "handmade jewelry gift"
+      ],
+      "type": "seller",
+      "spot_score": 15,
+      "followers": 1
+    },
+    {
+      "username": "coho_look",
+      "posts": 2,
+      "buyer": 0,
+      "seller": 2,
+      "other": 0,
+      "likes": 1,
+      "replies": 2,
+      "sample_url": "https://www.threads.com/@coho_look/post/DhMDko-DS-8",
+      "keywords": [
+        "beaded jewelry",
+        "handmade jewelry gift"
+      ],
+      "type": "seller",
+      "spot_score": 11,
+      "followers": 1014
+    },
+    {
+      "username": "yiyun724",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 3,
+      "sample_url": "https://www.threads.com/@yiyun724/post/DhM7z1Ijrmg",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 10,
+      "followers": 12
+    },
+    {
+      "username": "affectionatethreads",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 4,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@affectionatethreads/post/Dg9HhOKER7I",
+      "keywords": [
+        "beaded bracelet"
+      ],
+      "type": "seller",
+      "spot_score": 9,
+      "followers": 3
+    },
+    {
+      "username": "mamabeefcake",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 2,
+      "sample_url": "https://www.threads.com/@mamabeefcake/post/Dgvz30DgAYS",
+      "keywords": [
+        "beaded bracelet"
+      ],
+      "type": "seller",
+      "spot_score": 8,
+      "followers": null
+    },
+    {
+      "username": "csomall_official",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 2,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@csomall_official/post/DgG2YfJjh6X",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 7,
+      "followers": null
+    },
+    {
+      "username": "thesteampunkbuddha",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 2,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@thesteampunkbuddha/post/DhN9VlNgT6N",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 7,
+      "followers": null
+    },
+    {
+      "username": "beadedblissboutique",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 2,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@beadedblissboutique/post/DgfjXXyDChQ",
+      "keywords": [
+        "beaded bracelet"
+      ],
+      "type": "seller",
+      "spot_score": 7,
+      "followers": null
+    },
+    {
+      "username": "meterwoman44",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 2,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@meterwoman44/post/DhN2uj1jlc2",
+      "keywords": [
+        "bridesmaid jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 7,
+      "followers": null
+    },
+    {
+      "username": "aura_terrariums",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 4,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@aura_terrariums/post/DhN9QeII8Vt",
+      "keywords": [
+        "bridesmaid jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 7,
+      "followers": null
+    },
+    {
+      "username": "cleverlute",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 4,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@cleverlute/post/DhNgFaIG8YQ",
+      "keywords": [
+        "handmade jewelry gift"
+      ],
+      "type": "seller",
+      "spot_score": 7,
+      "followers": null
+    },
+    {
+      "username": "jljaxm2m",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 2,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@jljaxm2m/post/DhMzyuzD9HB",
+      "keywords": [
+        "handmade jewelry gift"
+      ],
+      "type": "seller",
+      "spot_score": 7,
+      "followers": null
+    },
+    {
+      "username": "catwizard_glass",
+      "posts": 2,
+      "buyer": 0,
+      "seller": 2,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@catwizard_glass/post/DhOFttokbwe",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 6,
+      "followers": null
+    },
+    {
+      "username": "me.deos",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 3,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@me.deos/post/DhNgsIBDZKd",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 6,
+      "followers": null
+    },
+    {
+      "username": "wanderingwapos",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@wanderingwapos/post/DhOA9eOmB3M",
+      "keywords": [
+        "beaded bracelet"
+      ],
+      "type": "seller",
+      "spot_score": 6,
+      "followers": null
+    },
+    {
+      "username": "katrinajones314",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@katrinajones314/post/DhMPtMrndTF",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 6,
+      "followers": null
+    },
+    {
+      "username": "martysatticauctions",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 2,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@martysatticauctions/post/DhMNK4Po7UK",
+      "keywords": [
+        "beaded bracelet"
+      ],
+      "type": "seller",
+      "spot_score": 5,
+      "followers": null
+    },
+    {
+      "username": "handmadebywolfgang",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 1,
+      "sample_url": "https://www.threads.com/@handmadebywolfgang/post/DhMJNYajTN0",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 5,
+      "followers": null
+    },
+    {
+      "username": "myjewelryshed",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 2,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@myjewelryshed/post/DhMdMzWnVGC",
+      "keywords": [
+        "handmade jewelry gift"
+      ],
+      "type": "seller",
+      "spot_score": 5,
+      "followers": null
+    },
+    {
+      "username": "sunbeamssunshine",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@sunbeamssunshine/post/DhODr3CEfoz",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 4,
+      "followers": null
+    },
+    {
+      "username": "oh_jewelry.ca",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@oh_jewelry.ca/post/DhL9kecmtHL",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 4,
+      "followers": null
+    },
+    {
+      "username": "jewelrybyscotti",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@jewelrybyscotti/post/DgLOYG6mUXI",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 4,
+      "followers": null
+    },
+    {
+      "username": "jc_the_trash_panda",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@jc_the_trash_panda/post/DhNiTfoG0nj",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 4,
+      "followers": null
+    },
+    {
+      "username": "tesorosavia",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@tesorosavia/post/DhOE2Y9oFnM",
+      "keywords": [
+        "beaded bracelet"
+      ],
+      "type": "seller",
+      "spot_score": 4,
+      "followers": null
+    },
+    {
+      "username": "mammathea",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@mammathea/post/DhM-vCEDT3-",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 4,
+      "followers": null
+    },
+    {
+      "username": "searosejewellery",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 1,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@searosejewellery/post/DhN0TAIHxIF",
+      "keywords": [
+        "handmade jewelry gift"
+      ],
+      "type": "seller",
+      "spot_score": 4,
+      "followers": null
+    },
+    {
+      "username": "majidesignsjewelry",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@majidesignsjewelry/post/DhN5n6hFkIh",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "designsinthelight",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@designsinthelight/post/DhN7yC9kc-R",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "normanlynne",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@normanlynne/post/DhNfOIpk52r",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "killen1977",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@killen1977/post/DhLyiM8H5oE",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "jewels_by_els",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@jewels_by_els/post/DhLlry9D3sl",
+      "keywords": [
+        "beaded jewelry"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "juliemariestudio",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@juliemariestudio/post/DhN40hWH8gl",
+      "keywords": [
+        "beaded bracelet"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "talyathomas28",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@talyathomas28/post/DhODQS1gdMZ",
+      "keywords": [
+        "beaded bracelet"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "brittanymyra",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@brittanymyra/post/DhNVibokbtB",
+      "keywords": [
+        "beaded bracelet"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "elysianmemoriesco",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@elysianmemoriesco/post/DhN7PCgJYDt",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "actuallyuseful_daily",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@actuallyuseful_daily/post/DhN5YFQETWH",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "_witchywomans_",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@_witchywomans_/post/DhNyJdvk0OY",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "seinerivercruise",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@seinerivercruise/post/DhMqTUcE1BZ",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "darroldhollett",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@darroldhollett/post/DhOEy7-jjCY",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "giraffe.4854308",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@giraffe.4854308/post/DhMnmbZE4S0",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "reliquarieus",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@reliquarieus/post/DhMW-OTQHK8",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "chezcaa_frezcaa",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@chezcaa_frezcaa/post/DhM6oL5AKmm",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "inkedbyfavor",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@inkedbyfavor/post/DhMyHm-JIeO",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "shalav599",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@shalav599/post/DhMGXZyDMtL",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "thelittlewhitestudio_",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@thelittlewhitestudio_/post/DhNxXDTE_4M",
+      "keywords": [
+        "gift for mom"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "mello_romello",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@mello_romello/post/DhM6hP7jnrF",
+      "keywords": [
+        "handmade jewelry gift"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    },
+    {
+      "username": "crealandia.official",
+      "posts": 1,
+      "buyer": 0,
+      "seller": 1,
+      "other": 0,
+      "likes": 0,
+      "replies": 0,
+      "sample_url": "https://www.threads.com/@crealandia.official/post/DhOElwRDVFw",
+      "keywords": [
+        "handmade jewelry gift"
+      ],
+      "type": "seller",
+      "spot_score": 3,
+      "followers": null
+    }
+  ],
+  "buyer_phrases": [
+    [
+      "i am looking for",
+      1
+    ],
+    [
+      "looking for",
+      1
+    ],
+    [
+      "gift for my",
+      1
+    ],
+    [
+      "i need some ideas",
+      1
+    ],
+    [
+      "need some ideas",
+      1
+    ],
+    [
+      "shopping for",
+      1
+    ],
+    [
+      "recommendations for a",
+      1
+    ],
+    [
+      "christmas gift",
+      1
+    ],
+    [
+      "ideas for",
+      1
+    ]
+  ]
+}
