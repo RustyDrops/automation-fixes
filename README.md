@@ -34,6 +34,7 @@ in the companion repo, [tinyfish-workflows](https://github.com/RustyDrops/tinyfi
 
 ### Website and listings
 - Your site quietly drifting out of date: [Storefront Fix List](https://github.com/RustyDrops/tinyfish-workflows/blob/main/storefront-fix-list.md)
+- Your Etsy listings ranking fine at home but buried in other countries: [Etsy Search Position Tracker](fixes/etsy-position-tracker/README.md)
 - Hours or listings changing without you knowing: [Listing Change Watch](https://github.com/RustyDrops/tinyfish-workflows/blob/main/listing-change-watch.md)
 - The menu online not matching the menu in the shop: [Menu Mismatch Check](https://github.com/RustyDrops/tinyfish-workflows/blob/main/menu-mismatch-check.md)
 
